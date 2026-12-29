@@ -4,8 +4,8 @@ min_version = "2026.10.21"
 node = "26.13.0"
 # Keep the standalone pnpm release in sync with package.json#packageManager.
 "aqua:pnpm/pnpm" = "12.14.0"
-# Security exception: Ruby 4.0.9 fixes the October 2026 Regexp vulnerabilities.
-ruby = "4.0.9"
+# Ruby 4.0.10 includes the November 2026 Regexp and String security fixes.
+ruby = "4.0.10"
 # Rust intentionally tracks the stable channel for this Rust library.
 rust = { version = "stable", profile = "minimal", components = "clippy,rustfmt" }
 "aqua:zizmorcore/zizmor" = "1.31.1"
